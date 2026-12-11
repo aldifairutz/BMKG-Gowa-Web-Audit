@@ -60,7 +60,6 @@ Layanan informasi geofisika menuntut kecepatan akses yang tinggi dan keakuratan 
 * **Temuan 2 (Antarmuka/UI):** Judul pada kartu Indikator Kinerja Utama (**IKU**) di sisi kanan mengalami pemotongan teks (*text truncation*).
 * **Rekomendasi Perbaikan:**
   1. Menyelaraskan kueri penyaringan status (*filter query*) antara tampilan ringkasan dashboard dengan database modul PTSP serta memperbarui mekanisme *cache*.
-  2. Menyesuaikan aturan CSS `text-wrap` dan proporsi ukuran font pada komponen kartu IKU.
 
 ![Validasi Dashboard PTSP](assets/validasi-dashboard-ptsp.png)
 
